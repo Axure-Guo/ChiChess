@@ -4,6 +4,8 @@
 
 [🎮 Play Online](https://chichess.guochi.org) · [📖 Project Archive](https://github.com/Axure-Guo/ChiChess)
 
+<img width="1200" height="675" alt="专题封面B6-1200x675" src="https://github.com/user-attachments/assets/5f9ecffa-a630-42ee-a72b-18f15d2c26c1" />
+
 ## What It Is
 
 ChiChess is neither a web game nor a chess app. It is a deep simulation — inside a severely constrained tool — of a real board's physical feel and the competitive state of an endgame: move legality, check and forced response, captures, undo, perpetual-check loss, timeout and stalemate adjudication, all driven by native Axure interactions.
