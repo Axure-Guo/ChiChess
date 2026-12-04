@@ -8,10 +8,9 @@
 
 - **Title**: Endgame 2026
 - **Brand**: ChiChess (Chi's Chess)
-- **Author**: Chi Guo ([www.guochi.org](https://www.guochi.org))
+- **Author**: Chi Guo ([www.guochi.org](http://www.guochi.org))
 - **Completed**: 2026-12
 - **Version**: v1.0
-- **SHA256**: `（待填：本地源文件压缩包指纹，用于时间锚定）`
 
 ## Technical Highlights
 
@@ -49,10 +48,9 @@ For commercial licensing, collaboration, or other inquiries, please contact:
 
 - **作品名称**：残局 2026（Endgame 2026）
 - **品牌**：ChiChess（池·棋）
-- **作者**：郭池（[www.guochi.org](https://www.guochi.org)）
+- **作者**：郭池（[www.guochi.org](http://www.guochi.org)）
 - **完成日期**：2026-12
 - **版本**：v1.0
-- **SHA256**：`（待填）`
 
 ## 技术亮点
 
