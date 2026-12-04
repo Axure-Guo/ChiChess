@@ -25,10 +25,6 @@
 
 The source file (.rp) and its archive are not publicly uploaded yet. The SHA256 hash above is the fingerprint of the local source archive, used for timestamp anchoring.
 
-## License
-
-See the rights statement inside the DEMO page.
-
 ## Contact
 
 Feel free to discuss, ask questions, or share your thoughts in GitHub Discussions.
@@ -64,10 +60,6 @@ For commercial licensing, collaboration, or other inquiries, please contact:
 ## 说明
 
 源文件（.rp）及其压缩包暂未公开上传。上述 SHA256 哈希值为本地源文件压缩包的指纹，用于时间锚定。
-
-## 权利声明
-
-详见 [DEMO 页面](https://chichess.guochi.org) 内的权利声明。
 
 ## 联系与交流
 
