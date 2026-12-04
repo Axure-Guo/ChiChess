@@ -1,80 +1,126 @@
 # Endgame 2026 · ChiChess
 
-> A Chinese chess endgame prototype built with Axure RP. All original, zero images.
+> A Chinese chess adjudication engine prototype built entirely with native Axure RP — no JavaScript, no external scripts. Just dynamic panels, variables, and conditional interactions.
 
 [🎮 Play Online](https://chichess.guochi.org) · [📖 Project Archive](https://github.com/Axure-Guo/ChiChess)
 
-## About
+## What It Is
 
-- **Title**: Endgame 2026
-- **Brand**: ChiChess (Chi's Chess)
-- **Author**: Chi Guo ([www.guochi.org](https://www.guochi.org))
-- **Completed**: 2026-12
-- **Version**: v1.0
-- **SHA256**: `（待填：本地源文件压缩包指纹，用于时间锚定）`
+ChiChess is neither a web game nor a chess app. It is a deep simulation — inside a severely constrained tool — of a real board's physical feel and the competitive state of an endgame: move legality, check and forced response, captures, undo, perpetual-check loss, timeout and stalemate adjudication, all driven by native Axure interactions.
 
-## Technical Highlights
+It is a separate direction from ChiTank by the same author: ChiTank explores **continuous real-time simulation** (multi-entity parallelism, collision, time-slice scheduling), while ChiChess explores **discrete-game adjudication** (turn pipeline, board snapshot rollback, rule enforcement). The two are independent — no iteration, no comparison.
 
-- **All Original**: No image assets; visuals are built entirely from Axure native widgets or Emoji.
-- **18 "Cores"**: The board's time is carved into 18 mutually exclusive "cores" — a slice of time that must own the board exclusively — overturning four default assumptions about "concurrency" in a no-code environment.
-- **Concurrency Lock**: Snapshot isolation + a WORM (write-once) global ledger + a spinning silence window. Frantic clicking cannot freeze, corrupt or ghost the board.
-- **Piece Memory**: Each of the 32 pieces carries its own state; private double-buffering was vetoed by Axure's physics and replaced by the WORM global ledger.
-- **Auditable Captured-Pieces Pool**: Geometry instead of lists — mask width equals captured count, auditable at a glance.
-- **More Easter Eggs to Discover**.
+## Highlights
 
-## Note
+- **Full rule set**: all seven piece types (rook / horse / cannon / elephant / advisor / king / pawn), with check, forced response and illegal-move rebound.
+- **Nine terminal conditions**: capture the king / timeout / resignation / draw offer / perpetual-check loss / 120 moves without capture / 300-move cap / pause escape / rematch — a closed judgment chain.
+- **Concurrency defense**: anchor snapshot isolation, single-writer discipline (only the move core writes the board), a WORM global ledger, the Grab lock, a 1ms wait and a spinning silence window — frantic clicking cannot pollute state.
+- **18-core engine**: 11 instantiated cores with distinct duties (triage / specialist / screening / pharmacy / adjudication). "18 cores" is a rhetorical figure: a core is a slice of time that must own the board exclusively — carved by timing, not by feature count.
+- **Undo**: snapshot + named-chain, 3 times per side, within a 5-second window.
+- **Dual-track**: portrait two-player face-to-face play on iPad, landscape solo endgame study on PC/Pad; automatic device detection with a manual escape hatch.
+- **Data foundation**: a 90-cell MapStr collision map, sharing the FEN letter system.
 
-The source file (.rp) and its archive are not publicly uploaded yet. The SHA256 hash above is the fingerprint of the local source archive, used for timestamp anchoring.
+## Engineering Status (Model 1 complete, 2026-11-24)
 
-## License
+| Dimension | Status |
+|---|---|
+| Rule layer | 7 / 7 complete, all verified |
+| Terminal system | Nine sources installed; judgment chain closed, no open holes |
+| Engine scale | 11 instantiated cores, ~18 cores (rhetorical) |
+| Global variables | 53 substantive variables (initial budget ≤30 exceeded; retrospective in a separate archive) |
+| Methodology | F101–F107, seven articles |
 
-See the rights statement inside the DEMO page.
+Model 2 (started 2026-11-25): landscape · solo · endgame study · axial symmetry.
 
-## Contact
+## Methodology (F Series)
 
-Feel free to discuss, ask questions, or share your thoughts in GitHub Discussions.
-For commercial licensing, collaboration, or other inquiries, please contact:
+Seven articles on how this was built, cross-published on Zhihu / Juejin / CSDN / Woshipm:
 
-- **Email:** live@aymi.cn
-- **Please include:** "ChiChess" in the subject line.
+| No. | Topic |
+|---|---|
+| F101 | From 32 events to one core: high cohesion and low coupling in Axure |
+| F102 | Hand-building a high-concurrency, pollution-proof architecture in constrained Axure |
+| F103 | High-concurrency pollution protection and double-buffering isolation |
+| F104 | Five physical addressing models in Axure |
+| F105 | Call boundaries: unidirectional dependency, listener feedback and this-ification |
+| F106 | Keeping the timeline and user actions from stepping on each other |
+| F107 | Prototype usability for the second audience: the internal team and the outsider button group |
 
+## Source Code
+
+This repository publishes project documentation and methodology; the Axure source file (.rp) is not public.
+
+## Author & License
+
+Chi Guo · [guochi.org](https://www.guochi.org)
+
+© 2026 Free for personal study; commercial use requires a license. Gameplay and rules pay homage to the Chinese chess category.
+
+Questions, commercial licensing and collaboration: live@aymi.cn (subject: "ChiChess").
+
+---
 
 # 残局 2026 · ChiChess
 
-> 一个用 Axure RP 做的中国象棋残局原型。全原创，零图片。
+> 纯 **Axure RP 原生**实现的中国象棋裁判引擎原型。不写一行 JavaScript，不嵌入任何外部脚本——全部依赖 Axure 的动态面板、中继器、变量与条件交互。
 
 [🎮 在线体验](https://chichess.guochi.org) · [📖 项目档案](https://github.com/Axure-Guo/ChiChess)
 
-## 简介
+## 这是什么
 
-- **作品名称**：残局 2026（Endgame 2026）
-- **品牌**：ChiChess（池·棋）
-- **作者**：郭池（[www.guochi.org](https://www.guochi.org)）
-- **完成日期**：2026-12
-- **版本**：v1.0
-- **SHA256**：`（待填）`
+ChiChess 不是网页游戏，也不是象棋 App。它是一次在 Axure 这个受限工具里，对真实棋盘物理触感与「残局」竞技状态的深度模拟：从走子合法性判定、将军与强制应将、吃子、悔棋，到长将判负、超时、困毙等九种终局裁决，全部由 Axure 原生交互驱动。
 
-## 技术亮点
+它与同一作者的 ChiTank 是两条独立方向：ChiTank 走**连续实时仿真**（多实体并行、碰撞、时间切片调度），ChiChess 走**离散博弈裁判**（回合流水线、盘面快照回溯、棋规判罚）。二者无迭代、无对照关系。
 
-- 全原创：无图片资源，视觉基于 Axure 原生控件或 Emoji
-- 18 个「核」：按「必须独占盘面、不能被插入的时间片」切出 18 个核，推翻了无代码环境下关于「并发」的四个默认假设
-- 并发锁：锚点快照隔离 + WORM 只写一次全局账本 + 自旋静默窗，狂点不卡死、不出乱码、不留残影
-- 棋子记忆：32 颗棋子各自持有状态；私有双缓冲被 Axure 物理限制否决后，以 WORM 全局账本破局
-- 天然可对账的吃子池：用几何（蒙层宽度）替代列表，宽度即数量，一眼可查
-- 还有更多彩蛋可以被探索
+## 核心能力
 
-## 说明
+- **完整棋规**：車馬炮象士將兵 7 类走法全部实现，含将军、强制应将、送将弹回
+- **九源终局**：擒王 / 超时 / 认输 / 提和 / 长将判负 / 120 步无吃子 / 300 步总步数 / 暂停逃生门 / 再来一局，判定链闭环
+- **并发防护**：锚点快照隔离、写者唯一（盘面只有落子一个写者）、WORM 只写一次全局账本、Grab 锁 + 1ms 等待 + 自旋静默窗，狂点不污染状态
+- **18 核引擎**：11 个实例化 Core 的职责分工（导医 / 大夫 / 体检科 / 药房 / 裁决所等）。「18 核」是修辞——一个核 = 一段必须独占盘面、不能被插队的时间，由时序切出，而非按功能数出来
+- **悔棋**：快照 + 点名链，每方 3 次、5 秒窗口
+- **双轨制**：竖屏双人面对面实战（iPad）、横屏单人残局推演（PC/Pad），设备识别自动切换 + 手动逃生门
+- **数据底座**：MapStr 90 位碰撞图，与 FEN 字母体系同源
 
-源文件（.rp）及其压缩包暂未公开上传。上述 SHA256 哈希值为本地源文件压缩包的指纹，用于时间锚定。
+## 工程状态（Model 1 收官，2026-11-24）
 
-## 权利声明
+| 维度 | 状态 |
+|---|---|
+| Rule 层 | 7 / 7 完成，全部实测通过 |
+| 终局体系 | 九源齐装，判定链闭环无待补 |
+| 引擎规模 | 11 个 Core，约 18 核（修辞） |
+| 全局变量 | 53 个实质变量（立项红线 ≤30 已突破，复盘另档） |
+| 方法论 | F101–F107 七篇成文 |
 
-详见 [DEMO 页面](https://chichess.guochi.org) 内的权利声明。
+Model 2（2026-11-25 启动）方向：横屏 · 单人 · 残局推演 · 轴对称。
 
-## 联系与交流
+## 方法论文章（F 系列）
 
-欢迎在 [GitHub Discussions](https://github.com/Axure-Guo/ChiChess/discussions) 中讨论、提问或分享你的想法。
-如需商用授权、合作或其他事宜，请联系：
+拆解本项目如何做到的七篇文章，知乎 / 掘金 / CSDN / 人人都是产品经理同步发布：
 
-- **邮箱 / Email:** live@aymi.cn
-- **邮件主题请注明 / Please include:** "ChiChess 交流" / "ChiChess License"
+| 篇 | 主题 |
+|---|---|
+| F101 | 从 32 个事件到 1 个核心：Axure 中的高内聚与低耦合 |
+| F102 | 在 Axure 受限环境中，手搓一套高并发与防污染架构 |
+| F103 | 高并发防污染与双缓冲隔离架构 |
+| F104 | Axure 的 5 种物理寻址模型 |
+| F105 | 调用边界——单向依赖、监听回流与 this 化 |
+| F106 | 时间轴与用户操作如何互不踩踏 |
+| F107 | 面向第二受众的原型易用性——内部团队与局外按钮组 |
+
+## 关于源码
+
+本仓库公开项目说明与方法论，**Axure 源文件（.rp）暂不公开**。项目存在性与时间点以 SHA256 锚定：
+
+```
+文件：ChiChess - 残局 2026.rp
+SHA256：<待作者填写>
+```
+
+## 作者与版权
+
+郭池 · [guochi.org](https://www.guochi.org)
+
+© 2026 个人学习用途免费；商用需授权。玩法与规则致敬中国象棋品类。
+
+交流、商用授权与合作：live@aymi.cn（邮件主题请注明 "ChiChess"）。
