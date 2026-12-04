@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="76px" height="76px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient cx="33.999999999999844" cy="34.00000000000002" r="82.39024390243901" gradientTransform="matrix(0 1 -0.9999999999999997 0 67.99999999999984 1.7763568394002505E-13 )" gradientUnits="userSpaceOnUse" id="RadialGradient4115">
+      <stop id="Stop4116" stop-color="#ffffff" offset="0" />
+      <stop id="Stop4117" stop-color="#ec808d" offset="1" />
+    </radialGradient>
+    <pattern id="BGPattern" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+    <mask fill="white" id="Clip4118">
+      <path d="M 0 34  C 0 14.959999999999997  14.959999999999997 0  34 0  C 53.04 0  68 14.959999999999997  68 34  C 68 53.04  53.04 68  34 68  C 14.959999999999997 68  0 53.04  0 34  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g transform="matrix(1 0 0 1 -4 -4 )">
+    <path d="M 0 34  C 0 14.959999999999997  14.959999999999997 0  34 0  C 53.04 0  68 14.959999999999997  68 34  C 68 53.04  53.04 68  34 68  C 14.959999999999997 68  0 53.04  0 34  Z " fill-rule="nonzero" fill="url(#RadialGradient4115)" stroke="none" transform="matrix(1 0 0 1 8 8 )" class="fill" />
+    <path d="M 0 34  C 0 14.959999999999997  14.959999999999997 0  34 0  C 53.04 0  68 14.959999999999997  68 34  C 68 53.04  53.04 68  34 68  C 14.959999999999997 68  0 53.04  0 34  Z " stroke-width="4" stroke-dasharray="0" stroke="rgba(217, 0, 27, 1)" fill="none" transform="matrix(1 0 0 1 8 8 )" class="stroke" mask="url(#Clip4118)" />
+  </g>
+  <style>svg { filter: drop-shadow(0px 0px 2px rgba(0, 0, 0, 0.6196078431372549)); }</style>
+</svg>

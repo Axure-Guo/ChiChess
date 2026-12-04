@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="50px" height="50px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient cx="24.521276595744723" cy="22.925531914893682" r="25.75175000755888" gradientTransform="matrix(0.04905677757704035 0.9987959914685919 -0.9987959914686065 0.04905677757704107 46.216271162763604 -2.6908735746130437 )" gradientUnits="userSpaceOnUse" id="RadialGradient4129">
+      <stop id="Stop4130" stop-color="#d9001b" stop-opacity="0.8" offset="0" />
+      <stop id="Stop4131" stop-color="#ffffff" stop-opacity="0" offset="1" />
+    </radialGradient>
+    <pattern id="BGPattern" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+    <mask fill="white" id="Clip4132">
+      <path d="M 0 25  C 0 10.999999999999998  10.999999999999998 0  25 0  C 39 0  50 10.999999999999998  50 25  C 50 39  39 50  25 50  C 10.999999999999998 50  0 39  0 25  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g>
+    <path d="M 0 25  C 0 10.999999999999998  10.999999999999998 0  25 0  C 39 0  50 10.999999999999998  50 25  C 50 39  39 50  25 50  C 10.999999999999998 50  0 39  0 25  Z " fill-rule="nonzero" fill="url(#RadialGradient4129)" stroke="none" class="fill" />
+    <path d="M 0 25  C 0 10.999999999999998  10.999999999999998 0  25 0  C 39 0  50 10.999999999999998  50 25  C 50 39  39 50  25 50  C 10.999999999999998 50  0 39  0 25  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" mask="url(#Clip4132)" />
+  </g>
+</svg>
