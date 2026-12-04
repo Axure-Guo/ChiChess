@@ -34,6 +34,14 @@ It is a separate direction from ChiTank by the same author: ChiTank explores **c
 
 Model 2 (started 2026-11-25): landscape · solo · endgame study · axial symmetry.
 
+## Release v1.0
+
+- **Version**: v1.0
+- **Release date**: 2026-11-24
+- **SHA256**: `38baa2af46b3a7ab0844df691a96422b35de15505fbbcef97d67768265a37bb4`
+
+The Axure source file (.rp) is not publicly distributed. The SHA256 above is the fingerprint of that source file (826,048 bytes), used as a time anchor.
+
 ## Methodology (F Series)
 
 Seven articles on how this was built, cross-published on Zhihu / Juejin / CSDN / Woshipm:
@@ -95,6 +103,14 @@ ChiChess 不是网页游戏，也不是象棋 App。它是一次在 Axure 这个
 | 方法论 | F101–F107 七篇成文 |
 
 Model 2（2026-11-25 启动）方向：横屏 · 单人 · 残局推演 · 轴对称。
+
+## 版本 v1.0
+
+- **版本**：v1.0
+- **完成日期**：2026-11-24
+- **SHA256**：`38baa2af46b3a7ab0844df691a96422b35de15505fbbcef97d67768265a37bb4`
+
+源文件（.rp）暂不公开上传。上述 SHA256 哈希值为该 .rp 源文件（826,048 字节）的指纹，用于时间锚定。
 
 ## 方法论文章（F 系列）
 
